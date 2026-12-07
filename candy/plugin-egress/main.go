@@ -42,8 +42,6 @@ var egressSchemaFS embed.FS
 //go:embed schema/*.cue
 var schemaFS embed.FS
 
-const calver = "2026.181.0001"
-
 // kindDefPaths maps each egress kind to its CUE def path among the package-less egress
 // schemas (the vendored cloud_config is compiled + registered separately).
 var kindDefPaths = map[string]string{
@@ -77,7 +75,7 @@ func NewProvider() pb.ProviderServer {
 // (compiled in newProvider); the served declaration schema is the uniform surface every
 // plugin presents.
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta(calver,
+	return sdk.NewMeta(
 		[]sdk.ProvidedCapability{{Class: "verb", Word: "egress"}},
 		schemaFS)
 }
