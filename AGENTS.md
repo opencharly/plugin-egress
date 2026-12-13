@@ -3,8 +3,8 @@
 Standalone plugin repo for the `egress` capability (`verb:egress`). The plugin is
 a Go module at `candy/plugin-egress/` (module path
 `github.com/opencharly/plugin-egress/candy/plugin-egress`); the root `charly.yml`
-only declares `discover: candy` so the repo is a project and its candy is
-scanned.
+declares `discover: candy`, so the repo is a project and
+its candy is scanned, and in `plugin:` the plugins its documents use.
 
 Canonical files:
 

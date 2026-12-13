@@ -57,7 +57,7 @@ plugin candy in a project that needs egress validation:
   (the served declaration surface), `egress-schemas/` (the internal validation
   schemas + the vendored cloud-config), `testdata/` (golden files),
   `cmd/serve/main.go`.
-- `charly.yml` — the root project manifest (`discover: candy`).
+- `charly.yml` — the root project manifest (`discover: candy`, `plugin:`).
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
